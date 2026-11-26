@@ -4,7 +4,7 @@
 
 |---------+-----------------------------------------------|
 | source  | git:git://git.savannah.nongnu.org/femlisp.git |
-| commit  | f292af9                                       |
+| commit  | 4704702                                       |
 | systems | femlisp                                       |
 |---------+-----------------------------------------------|
    
